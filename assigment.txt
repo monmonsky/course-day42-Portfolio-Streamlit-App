@@ -1,0 +1,100 @@
+Assignment Guidance: Portfolio Building with Streamlit
+
+MLOPS
+Objectives
+Student mampu memahami dasar-dasar penggunaan Streamlit untuk membangun aplikasi berbasis web.
+Student mampu mengimplementasikan struktur kode modular dalam aplikasi Streamlit.
+Student mampu menggunakan fitur-fitur utama Streamlit untuk menampilkan data, visualisasi, dan elemen interaktif.
+Student mampu merancang aplikasi Streamlit yang responsif dengan sidebar dan navigasi.
+Student mampu men-deploy aplikasi Streamlit di cloud atau platform hosting lainnya.
+Deskripsi Assignment
+Assignment ini berfokus pada implementasi praktik MLOps end-to-end menggunakan dataset House Prices Advanced Regression Techniques dari Kaggle. Student akan mengembangkan pipeline machine learning yang siap produksi dengan mengikuti best practice industri.
+Link : dataset (atau bebas) https://www.kaggle.com/c/house-prices-advanced-regression-techniques
+
+Detail Assignment
+Soal 1: (Nama Project) With Streamlit
+Deskripsi:
+Membuat tampilan awal untuk membranding diri dengan menggunakan Streamlit.
+Instruksi:
+Buat aplikasi Streamlit dengan judul: "My Portfolio with Streamlit".
+Tambahkan deskripsi singkat di awal aplikasi yang menjelaskan apa yang akan ditampilkan dalam portofolio Anda.
+Soal 2: Konten Portofolio
+Deskripsi:
+Membuat kontent menarik dengan menggunakan streamlit.
+Instruksi:
+Bagian 1: Tentang Saya
+Tambahkan informasi tentang diri Anda (nama, latar belakang pendidikan/profesional, keahlian).
+Gunakan elemen teks (st.text, st.markdown) untuk menampilkan informasi ini.
+
+Bagian 2: Proyek Saya
+Tambahkan daftar proyek yang pernah Anda kerjakan (minimal 3 proyek).
+Setiap proyek harus mencakup:
+Judul proyek.
+Deskripsi singkat.
+Gambar atau visualisasi proyek.
+Gunakan elemen seperti st.write, st.image, atau st.button untuk menampilkan proyek-proyek ini.
+Bagian 3: Tampilan untuk implementasi prediksi berbasis model yang sudah dilatih
+menyediakan page upload untuk user dalam mengupload file csv kemudian.
+menyediakan button untuk trigger pipeline prediksi.
+menampilkan hasil prediksi
+
+ISoal 3: Visualisasi Model dan Data dengan Streamlit
+Deskripsi:
+Buat visualisasi data dan performa model machine learning Anda menggunakan Streamlit.
+Instruksi:
+Tampilkan visualisasi dataset, seperti distribusi fitur atau korelasi antar fitur, dalam antarmuka Streamlit.
+Buat visualisasi performa model, seperti grafik confusion matrix, learning curve, atau metrik lain (misalnya RMSE, MAE, R²) setelah proses pelatihan.
+Sediakan opsi interaktif agar pengguna dapat memilih model tertentu untuk divisualisasikan
+Soal 4: Deploy Pipeline Machine Learning dengan Streamlit
+Deskripsi:
+Integrasikan pipeline prediksi ke dalam aplikasi Streamlit sehingga pengguna dapat melakukan prediksi langsung melalui antarmuka.
+Instruksi:
+Buat halaman di Streamlit untuk mengunggah dataset input (misalnya file CSV) dan melakukan prediksi dengan model yang telah dilatih.
+Tambahkan validasi input (misalnya memeriksa format file atau tipe data) menggunakan elemen Streamlit.
+Tampilkan hasil prediksi dalam bentuk tabel atau grafik pada aplikasi Streamlit.
+
+
+Tools
+VSCODE/PYCHARM
+Pengumpulan Assignment
+
+Deadline : 
+Maksimal H+7 Kelas (Pukul 23.30 WIB)
+
+Details :
+Dikumpulkan dalam bentuk Link Linkedin, di LMS
+
+
+Indikator Penilaian
+No.
+Aspek Penilaian
+Parameter
+Bobot Maksimal
+1
+Tampilan Awal dan Branding Aplikasi.
+Membuat aplikasi dengan judul dan deskripsi singkat yang menjelaskan isi portofolio secara jelas dan menarik.
+20
+2
+Konten Portofolio
+Membuat 3 bagian utama (Tentang Saya, Proyek Saya, Tampilan untuk implementasi prediksi berbasis model yang sudah dilatih) dengan elemen teks, tautan, dan visualisasi.
+30
+4
+
+
+
+
+
+Visualisasi Model dan Data
+
+
+
+Membuat visualisasi data (distribusi fitur, korelasi) dan performa model (confusion matrix, learning curve).
+30
+5
+Integrasi dan Deployment Pipeline di Streamlit
+Mengintegrasikan pipeline prediksi dengan antarmuka Streamlit, termasuk validasi input dan tampilan hasil.
+20
+
+
+
+
